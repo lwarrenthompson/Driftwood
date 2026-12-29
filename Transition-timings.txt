@@ -1,0 +1,25 @@
+Before
+12-28 20:10:13.179  5445  5445 I DWPanel : 0 83 1080 1875
+12-28 20:10:13.417  5762  5762 I xcertplay-usb: Picture: 1080x1920 at 0,0 -> 1080x4301 at 0,0, window 1080x800 -> 1080x1792, root 1080x800 at 0,0 -> 1080x1792 at 0,0, view 1080x800 at 0,0 -> 1080x1792 at 0,0 (view 1080x1
+12-28 20:10:13.919  5762  5762 I xcertplay-usb: Picture: 1080x4301 at 0,0 -> 1008x1792 at 36,0, view area 4 -> 0 (view 1080x1792 at 0,0, root 1080x1792 at 0,0, window 1080x1792, strip 0 px, session 1080x1920, view area 0
+12-28 20:10:13.920  5762  5762 I xcertplay-usb: Window 1080x800 -> 1080x1792: live, view area 0 1080x1920 split=false portrait=true turned=false sent=true
+12-28 20:10:17.281  5445  5445 I DWPanel : 0 83 1080 883
+12-28 20:10:17.530  5762  5762 I xcertplay-usb: Picture: 1008x1792 at 36,0 -> 450x800 at 315,0, window 1080x1792 -> 1080x800, root 1080x1792 at 0,0 -> 1080x800 at 0,0, view 1080x1792 at 0,0 -> 1080x800 at 0,0 (view 1080x
+12-28 20:10:18.031  5762  5762 I xcertplay-usb: Picture: 450x800 at 315,0 -> 1080x1920 at 0,0, view area 0 -> 4 (view 1080x800 at 0,0, root 1080x800 at 0,0, window 1080x800, strip 0 px, session 1080x1920, view area 4, sp
+12-28 20:10:18.032  5762  5762 I xcertplay-usb: Window 1080x1792 -> 1080x800: live, view area 4 1080x800 split=true portrait=true turned=false sent=true
+
+With Driftwood fade
+12-28 20:29:17.939  9521  9521 I DWResize: Fade from 0 83 1080 883
+12-28 20:29:18.105  9521  9521 I DWPanel : 0 83 1080 1875
+12-28 20:29:18.366  5122  5122 I xcertplay-usb: Picture: 1080x1920 at 0,0 -> 1080x4301 at 0,0, window 1080x800 -> 1080x1792, root 1080x800 at 0,0 -> 1080x1792 at 0,0, view 1080x800 at 0,0 -> 1080x179
+12-28 20:29:18.871  5122  5122 I xcertplay-usb: Picture: 1080x4301 at 0,0 -> 1008x1792 at 36,0, view area 4 -> 0 (view 1080x1792 at 0,0, root 1080x1792 at 0,0, window 1080x1792, strip 0 px, session 1
+12-28 20:29:18.872  5122  5122 I xcertplay-usb: Window 1080x800 -> 1080x1792: live, view area 0 1080x1920 split=false portrait=true turned=false sent=true
+12-28 20:29:19.128  9521  9521 I DWResize: Window confirmed 0 83 1080 1875
+12-28 20:29:19.707  9521  9521 I DWResize: Fade complete
+12-28 20:29:22.027  9521  9521 I DWResize: Fade from 0 83 1080 1875
+12-28 20:29:22.202  9521  9521 I DWPanel : 0 83 1080 883
+12-28 20:29:22.429  5122  5122 I xcertplay-usb: Picture: 1008x1792 at 36,0 -> 450x800 at 315,0, window 1080x1792 -> 1080x800, root 1080x1792 at 0,0 -> 1080x800 at 0,0, view 1080x1792 at 0,0 -> 1080x8
+12-28 20:29:22.930  5122  5122 I xcertplay-usb: Picture: 450x800 at 315,0 -> 1080x1920 at 0,0, view area 0 -> 4 (view 1080x800 at 0,0, root 1080x800 at 0,0, window 1080x800, strip 0 px, session 1080x
+12-28 20:29:22.930  5122  5122 I xcertplay-usb: Window 1080x1792 -> 1080x800: live, view area 4 1080x800 split=true portrait=true turned=false sent=true
+12-28 20:29:23.771  9521  9521 I DWResize: Window confirmed 0 83 1080 883
+12-28 20:29:24.006  9521  9521 I DWResize: Fade complete
